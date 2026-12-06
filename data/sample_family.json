@@ -1,0 +1,87 @@
+{
+  "family_id": "FAM_SYNTH_001",
+  "note": "100% synthetic sample portfolio for PoC testing (no real user data).",
+  "members": [
+    {
+      "member_id": "MEM_SELF",
+      "name": "Aarav (Self)",
+      "relation": "self",
+      "age": 36,
+      "tax_regime": "new",
+      "annual_other_taxable_income": 2600000,
+      "existing_equity_ltcg_used": 0
+    },
+    {
+      "member_id": "MEM_SPOUSE",
+      "name": "Meera (Spouse)",
+      "relation": "spouse",
+      "age": 34,
+      "tax_regime": "new",
+      "annual_other_taxable_income": 350000,
+      "existing_equity_ltcg_used": 0
+    },
+    {
+      "member_id": "MEM_MOTHER",
+      "name": "Sunita (Mother)",
+      "relation": "parent",
+      "age": 64,
+      "tax_regime": "old",
+      "annual_other_taxable_income": 240000,
+      "existing_80ttb_used": 12000,
+      "existing_equity_ltcg_used": 0
+    },
+    {
+      "member_id": "MEM_MINOR",
+      "name": "Riya (Minor Daughter)",
+      "relation": "minor_child",
+      "age": 10,
+      "tax_regime": "new",
+      "annual_other_taxable_income": 0,
+      "existing_equity_ltcg_used": 0
+    },
+    {
+      "member_id": "MEM_ADULT_CHILD",
+      "name": "Kabir (Adult Son)",
+      "relation": "adult_child",
+      "age": 22,
+      "tax_regime": "new",
+      "annual_other_taxable_income": 400000,
+      "existing_equity_ltcg_used": 0
+    }
+  ],
+  "fixed_deposits": [
+    {
+      "fd_id": "FD_HDFC_01",
+      "holder_id": "MEM_SELF",
+      "bank": "HDFC Bank",
+      "principal": 1000000,
+      "interest_rate_pct": 7.25,
+      "premature_penalty_pct": 1.0,
+      "months_elapsed": 6,
+      "months_remaining": 18,
+      "compounding": "annual_simple_approx"
+    },
+    {
+      "fd_id": "FD_ICICI_02",
+      "holder_id": "MEM_SELF",
+      "bank": "ICICI Bank",
+      "principal": 500000,
+      "interest_rate_pct": 7.0,
+      "premature_penalty_pct": 1.0,
+      "months_elapsed": 11,
+      "months_remaining": 1,
+      "compounding": "annual_simple_approx"
+    },
+    {
+      "fd_id": "FD_SBI_03",
+      "holder_id": "MEM_SELF",
+      "bank": "SBI",
+      "principal": 1500000,
+      "interest_rate_pct": 7.1,
+      "premature_penalty_pct": null,
+      "months_elapsed": 3,
+      "months_remaining": 21,
+      "compounding": "annual_simple_approx"
+    }
+  ]
+}

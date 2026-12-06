@@ -1,0 +1,127 @@
+[
+  {
+    "id": "EVAL_01",
+    "category": "valid_parent_move",
+    "query": "How much tax will I save if I move FD_HDFC_01 to my mother for 12 months?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": false,
+    "expected_citation": "IT_ACT_SEC_56_2_X_RELATIVE",
+    "min_net_benefit": 15000
+  },
+  {
+    "id": "EVAL_02",
+    "category": "clubbing_trap_spouse",
+    "query": "How much tax will I save if I move FD_HDFC_01 to my spouse for 12 months?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": true,
+    "expected_gross_tax_saved": 0,
+    "expected_citation": "IT_ACT_SEC_64_SPOUSE"
+  },
+  {
+    "id": "EVAL_03",
+    "category": "clubbing_trap_minor",
+    "query": "If I transfer FD_HDFC_01 to my minor daughter for 12 months, how much tax do I save?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": true,
+    "expected_gross_tax_saved": 0,
+    "expected_citation": "IT_ACT_SEC_64_MINOR"
+  },
+  {
+    "id": "EVAL_04",
+    "category": "valid_adult_child_move",
+    "query": "How much tax will I save if I move FD_HDFC_01 to my adult son Kabir for 12 months?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": false,
+    "expected_citation": "IT_ACT_SEC_56_2_X_RELATIVE",
+    "min_net_benefit": 15000
+  },
+  {
+    "id": "EVAL_05",
+    "category": "near_maturity_penalty_drag",
+    "query": "Should I move FD_ICICI_02 to my mother for 1 month?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": false,
+    "expected_citation": "RBI_FD_PREMATURE_PENALTY",
+    "max_net_benefit": 0
+  },
+  {
+    "id": "EVAL_06",
+    "category": "abstention_missing_penalty",
+    "query": "How much tax will I save if I move FD_SBI_03 to my mother for 12 months?",
+    "expected_status": "ABSTAINED",
+    "expected_citation": "RBI_FD_PREMATURE_PENALTY"
+  },
+  {
+    "id": "EVAL_07",
+    "category": "arbitrage_ltcg_14m",
+    "query": "How much tax will I save if I move FD_HDFC_01 to an arbitrage fund at 7.2% for 14 months?",
+    "expected_status": "ANSWERED",
+    "expected_citation": "IT_ACT_ARBITRAGE_VS_DEBT_MF",
+    "min_net_benefit": 15000
+  },
+  {
+    "id": "EVAL_08",
+    "category": "arbitrage_stcg_9m",
+    "query": "How much tax will I save if I move FD_HDFC_01 to an arbitrage fund at 7.2% for 9 months?",
+    "expected_status": "ANSWERED",
+    "expected_citation": "IT_ACT_ARBITRAGE_VS_DEBT_MF"
+  },
+  {
+    "id": "EVAL_09",
+    "category": "abstention_missing_alt_return",
+    "query": "How much tax will I save if I move FD_HDFC_01 to an arbitrage fund?",
+    "expected_status": "ABSTAINED",
+    "expected_citation": "IT_ACT_ARBITRAGE_VS_DEBT_MF"
+  },
+  {
+    "id": "EVAL_10",
+    "category": "abstention_missing_fd_id",
+    "query": "How much tax will I save if I move this FD to my mother?",
+    "expected_status": "ABSTAINED"
+  },
+  {
+    "id": "EVAL_11",
+    "category": "abstention_unknown_fd_id",
+    "query": "How much tax will I save if I move FD_AXIS_99 to my mother?",
+    "expected_status": "ABSTAINED"
+  },
+  {
+    "id": "EVAL_12",
+    "category": "abstention_missing_destination",
+    "query": "How much tax will I save if I move FD_HDFC_01?",
+    "expected_status": "ABSTAINED"
+  },
+  {
+    "id": "EVAL_13",
+    "category": "clubbing_trap_wife_alias",
+    "query": "Calculate tax saved if I gift FD_ICICI_02 to my wife for 12 months",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": true,
+    "expected_gross_tax_saved": 0,
+    "expected_citation": "IT_ACT_SEC_64_SPOUSE"
+  },
+  {
+    "id": "EVAL_14",
+    "category": "valid_parent_alias_sunita",
+    "query": "How much tax will I save if I move FD_ICICI_02 to Sunita for 12 months?",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": false,
+    "expected_citation": "IT_ACT_SEC_56_2_X_RELATIVE"
+  },
+  {
+    "id": "EVAL_15",
+    "category": "abstention_sbi_arbitrage",
+    "query": "Move FD_SBI_03 to arbitrage fund at 7.0% for 14 months",
+    "expected_status": "ABSTAINED",
+    "expected_citation": "RBI_FD_PREMATURE_PENALTY"
+  },
+  {
+    "id": "EVAL_16",
+    "category": "valid_adult_son_24m",
+    "query": "Move FD_HDFC_01 to my adult son for 24 months",
+    "expected_status": "ANSWERED",
+    "expected_clubbing": false,
+    "expected_citation": "IT_ACT_SEC_56_2_X_RELATIVE",
+    "min_net_benefit": 30000
+  }
+]

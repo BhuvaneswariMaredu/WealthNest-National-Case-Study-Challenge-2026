@@ -1,0 +1,66 @@
+[
+  {
+    "chunk_id": "IT_ACT_SEC_64_SPOUSE",
+    "title": "Clubbing of Income — Transfer to Spouse",
+    "effective_fy": "FY 2025-26",
+    "category": "clubbing",
+    "keywords": ["spouse", "wife", "husband", "gift", "move", "fd", "fixed deposit", "clubbing", "section 64"],
+    "text": "Under Section 64(1)(iv) of the Income-tax Act, 1961, if an individual transfers an asset (including a Fixed Deposit or cash later placed in an FD) directly or indirectly to their spouse without adequate consideration, any interest income arising from that asset is clubbed with and taxed in the hands of the transferor, not the spouse."
+  },
+  {
+    "chunk_id": "IT_ACT_SEC_64_MINOR",
+    "title": "Clubbing of Income — Minor Child",
+    "effective_fy": "FY 2025-26",
+    "category": "clubbing",
+    "keywords": ["minor", "child", "son", "daughter", "under 18", "clubbing", "64(1A)", "1500", "exemption"],
+    "text": "Under Section 64(1A) of the Income-tax Act, 1961, income of a minor child (including FD interest) is clubbed with the income of the parent whose total income is higher. Under the Old Regime, an exemption up to Rs 1,500 per minor child is available u/s 10(32); under the New Regime u/s 115BAC, this Rs 1,500 exemption is not available."
+  },
+  {
+    "chunk_id": "IT_ACT_SEC_56_2_X_RELATIVE",
+    "title": "Tax-Exempt Gift to Specified Relatives (Adult Child / Parents)",
+    "effective_fy": "FY 2025-26",
+    "category": "gift_tax",
+    "keywords": ["parent", "mother", "father", "adult child", "son", "daughter", "gift", "56(2)(x)", "relative", "senior citizen"],
+    "text": "Under Section 56(2)(x), money or assets gifted to specified relatives—including parents or an adult child (18+)—are exempt from gift tax in the hands of the recipient, and Section 64 clubbing does not apply to adult children or parents. Subsequent interest earned on the gifted principal is taxed at the recipient's applicable income tax slab."
+  },
+  {
+    "chunk_id": "IT_ACT_NEW_REGIME_FY25_26",
+    "title": "New Tax Regime Slabs & Rebate (FY 2025-26 / AY 2026-27)",
+    "effective_fy": "FY 2025-26",
+    "category": "tax_slabs",
+    "keywords": ["new regime", "115bac", "slab", "rebate", "87a", "12 lakh", "cess", "4%", "fy 2025-26"],
+    "text": "For FY 2025-26 (AY 2026-27) under the New Tax Regime (Sec 115BAC): 0-4L: 0%, 4L-8L: 5%, 8L-12L: 10%, 12L-16L: 15%, 16L-20L: 20%, 20L-24L: 25%, above 24L: 30%. Section 87A rebate makes tax zero for resident individuals with normal taxable income up to Rs 12,00,000. Health & Education Cess of 4% applies on income tax plus surcharge."
+  },
+  {
+    "chunk_id": "IT_ACT_OLD_REGIME_SLABS",
+    "title": "Old Tax Regime Slabs & Senior Citizen Rules",
+    "effective_fy": "FY 2025-26",
+    "category": "tax_slabs",
+    "keywords": ["old regime", "slab", "senior citizen", "80ttb", "80tta", "50000", "fd interest", "cess"],
+    "text": "Under the Old Tax Regime: for individuals below 60, 0-2.5L: 0%, 2.5L-5L: 5%, 5L-10L: 20%, above 10L: 30%. For resident senior citizens (60 to <80), 0-3L: 0%, 3L-5L: 5%, 5L-10L: 20%, above 10L: 30%. Resident senior citizens in the Old Regime can claim Section 80TTB deduction up to Rs 50,000 on bank/post office FD and savings interest. Section 87A rebate applies up to Rs 5,00,000 taxable income. 4% Health & Education Cess applies."
+  },
+  {
+    "chunk_id": "IT_ACT_SEC_194A_TDS",
+    "title": "TDS on Bank Fixed Deposit Interest (Section 194A)",
+    "effective_fy": "FY 2025-26",
+    "category": "tds",
+    "keywords": ["tds", "194a", "form 15g", "form 15h", "bank", "fd", "threshold", "100000", "50000"],
+    "text": "Under Section 194A (updated Finance Act 2025 for FY 2025-26), banks deduct 10% TDS when annual FD interest exceeds Rs 50,000 for non-senior citizens (previously Rs 40,000) and Rs 1,00,000 for senior citizens (previously Rs 50,000). TDS is not an extra tax; final liability depends on total taxable income slab, and Form 15G/15H can avoid TDS if total tax is nil."
+  },
+  {
+    "chunk_id": "RBI_FD_PREMATURE_PENALTY",
+    "title": "Premature Withdrawal Penalty on Bank Fixed Deposits",
+    "effective_fy": "FY 2025-26",
+    "category": "fd_rules",
+    "keywords": ["premature", "break", "penalty", "closure", "fd", "early withdrawal", "interest"],
+    "text": "Most Indian scheduled commercial banks charge a premature withdrawal penalty of 0.50% to 1.00% on the contracted/applicable card rate for the actual period the FD remained with the bank when broken before maturity. Interest already accrued may be clawed back or adjusted from principal/payout, which can exceed short-term tax savings if maturity is near."
+  },
+  {
+    "chunk_id": "IT_ACT_ARBITRAGE_VS_DEBT_MF",
+    "title": "Arbitrage Mutual Funds vs Bank FD / Debt Funds Taxation",
+    "effective_fy": "FY 2025-26",
+    "category": "mutual_funds",
+    "keywords": ["arbitrage", "debt", "mutual fund", "stcg", "ltcg", "12.5%", "20%", "1.25 lakh", "equity"],
+    "text": "Arbitrage funds (>=65% equity) are taxed as equity-oriented funds: STCG (holding <=12 months) is taxed at 20% u/s 111A, while LTCG (holding >12 months) is taxed at 12.5% u/s 112A above an aggregate Rs 1,25,000 annual exemption (plus 4% cess). Specified Debt Mutual Funds (>65% debt) purchased on or after 1 April 2023 are taxed at the investor's marginal slab rate u/s 50AA regardless of holding period, offering no rate advantage over FDs (only tax deferral until redemption)."
+  }
+]
